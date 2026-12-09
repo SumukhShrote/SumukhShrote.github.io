@@ -8,6 +8,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <style>
+    #about .about-text { text-align: justify; }
+    #contact .section-inner,
+    #contact .section-title,
+    #contact .contact-email,
+    #contact .contact-links { text-align: center; }
+    #contact .contact-links { justify-content: center; }
+  </style>
 </head>
 <body>
 
@@ -120,18 +128,6 @@
       <ul class="card-list">
 
         <li class="card-item">
-          <!-- Add paper thumbnail here when available. -->
-          <div class="card-body">
-            <p class="card-title">Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation</p>
-            <p class="card-meta"><strong>Sumukh Shrote</strong>, Shenbagaraj Kannapiran, Eric Eaton, Camillo Jose Taylor · arXiv preprint · 2026</p>
-            <p class="card-desc">Persistent semantic navigation on Boston Dynamics Spot with a reversible memory-update mechanism that accounts for correlated verification failures and separates the usefulness of a memory for navigation from evidence of object absence.</p>
-            <div class="card-links">
-              <a href="https://arxiv.org/abs/2611.34915" target="_blank" rel="noopener noreferrer">Preprint ↗</a>
-            </div>
-          </div>
-        </li>
-
-        <li class="card-item">
           <img class="card-thumb" src="assets/dock.png" alt="Autonomous Docking paper thumbnail" />
           <div class="card-body">
             <p class="card-title">Autonomous Docking for Underwater Drones Using ArUco Marker Based Localization</p>
@@ -232,7 +228,7 @@
       <ul class="card-list">
 
         <li class="card-item">
-          <!-- Add quadrotor project image or GIF here when available. -->
+          <img class="card-thumb" src="assets/quad.png" alt="Visual Quadrotor Control" />
           <div class="card-body">
             <p class="card-title">Visual Quadrotor Control</p>
             <p class="card-meta">Isaac Lab · Transformers · Structured Representation Learning · DAgger</p>
@@ -245,13 +241,25 @@
 
         <!-- DRAFT: assumed collaborator project. Confirm this is the intended project and that the team approves linking the repository before deploying this website. -->
         <li class="card-item">
-          <!-- Add ContactWM project image or GIF here when available. -->
+          <img class="card-thumb" src="assets/stack.png" alt="ContactWM robotic object stacking" />
           <div class="card-body">
             <p class="card-title">ContactWM: Contact-Conditioned Object-Centric World Models for Visual Robotic Manipulation</p>
             <p class="card-meta">University of Pennsylvania · CIS 6280 · Collaborative Research Project</p>
             <p class="card-desc">A contact-aware, action-conditioned world model for long-horizon visual object stacking. The learned dynamics support physical state estimation from RGB observations and executed actions, supplying a structured feedback controller. In simulation, the system improved mean peak stack count from 1.38 to 2.82 objects relative to the original planning baseline.</p>
             <div class="card-links">
               <a href="https://github.com/JanhaviChaurasia/RoboStack_WorldModel" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="card-item">
+          <img class="card-thumb" src="assets/drone_race_rl.png" alt="Quadcopter Racing with Curriculum RL" />
+          <div class="card-body">
+            <p class="card-title">Quadcopter Racing with Curriculum RL</p>
+            <p class="card-meta">Isaac Lab · Isaac Sim</p>
+            <p class="card-desc">Two-phase curriculum covering standard gate racing then a powerloop maneuver within a single training run. Custom phantom-gate representation and hybrid reward function with maneuver-specific shaping terms.</p>
+            <div class="card-links">
+              <a href="https://github.com/SumukhShrote/Drone_Racing-Physical-Intelligence" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
           </div>
         </li>
